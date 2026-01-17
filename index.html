@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>מרכז הנתונים שלי</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="card">
+        <h1>שלום, <span id="displayName">אורח</span>!</h1>
+        <p>השם שלך שמור ב-LocalStorage</p>
+        
+        <input type="text" id="nameInput" placeholder="עדכן שם...">
+        <button id="updateBtn">שמור שם</button>
+
+        <hr>
+
+        <h3>מדדי שוק (בזמן אמת)</h3>
+        <div id="market-data">
+            <div class="asset">ביטקוין: <span id="btc-price">טוען...</span></div>
+            <div class="asset">זהב (אונקיה): <span id="gold-price">טוען...</span></div>
+            <div class="asset">כסף (אונקיה): <span id="silver-price">טוען...</span></div>
+        </div>
+        
+        <button onclick="fetchAllData()" class="refresh-btn">רענן נתונים</button>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
